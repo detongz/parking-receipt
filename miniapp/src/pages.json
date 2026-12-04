@@ -1,0 +1,4 @@
+{
+  "pages": [{ "path": "pages/index/index", "style": { "navigationBarTitleText": "消费换停车" } }],
+  "globalStyle": { "navigationBarBackgroundColor": "#f7f5ef", "navigationBarTextStyle": "black", "backgroundColor": "#f7f5ef" }
+}

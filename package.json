@@ -1,0 +1,16 @@
+{
+  "name": "parking-receipt",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["server", "miniapp"],
+  "engines": { "node": ">=22.18" },
+  "overrides": { "tencentcloud-sdk-nodejs-common": { "uuid": "^11.1.1" } },
+  "scripts": {
+    "dev": "npm run dev -w server",
+    "start": "npm start -w server",
+    "test": "npm test -w server",
+    "build:mp-weixin": "npm run build:mp-weixin -w miniapp",
+    "check": "npm run check --workspaces"
+  }
+}
